@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#111126">
+<title>Krazvion AI Fun — Play. Create. Share.</title>
+<style>
+:root{--bg:#0d0d1d;--panel:#17172d;--panel2:#20203b;--text:#f5f4ff;--muted:#aaa9c6;--pink:#ff5ca8;--purple:#9b7bff;--cyan:#55d9e8;--line:#30304e}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 15% 0%,#29204d 0,transparent 36%),radial-gradient(ellipse at 90% 10%,#3b1740 0,transparent 30%),var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;min-height:100vh}
+button,input{font:inherit}button{cursor:pointer}.wrap{max-width:1120px;margin:auto;padding:22px}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:8px 0 24px}.brand{display:flex;align-items:center;gap:11px;font-weight:850;font-size:19px;letter-spacing:-.4px}.logo{width:42px;height:42px;border-radius:14px;background:linear-gradient(135deg,var(--pink),var(--purple),var(--cyan));display:grid;place-items:center;color:#101020;font-weight:1000;font-size:21px;box-shadow:0 8px 28px #9b7bff44}.tag{border:1px solid #4a426d;background:#211d39;color:#d8ceff;padding:7px 12px;border-radius:99px;font-size:12px}
+.hero{text-align:center;padding:42px 12px 32px}.eyebrow{color:var(--cyan);font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase}.hero h1{font-size:clamp(36px,7vw,66px);line-height:1.02;letter-spacing:-2px;margin:14px auto;max-width:850px}.gradient{background:linear-gradient(90deg,#ff70b5,#a58aff,#59e4ee);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{color:var(--muted);max-width:620px;margin:0 auto;font-size:16px;line-height:1.65}
+.section-title{display:flex;justify-content:space-between;align-items:end;margin:24px 0 14px;gap:12px}.section-title h2{font-size:21px;margin:0}.section-title span{font-size:12px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat( auto-fit,minmax(220px,1fr));gap:14px}.tool{background:linear-gradient(145deg,#1d1c36,#141427);border:1px solid var(--line);border-radius:20px;padding:19px;min-height:164px;transition:.2s;cursor:pointer;text-align:left;color:var(--text)}.tool:hover{transform:translateY(-3px);border-color:#8070c5;box-shadow:0 12px 35px #0005}.tool .emoji{font-size:28px}.tool h3{margin:12px 0 5px;font-size:17px}.tool p{margin:0;color:var(--muted);font-size:13px;line-height:1.5}
+.panel{margin-top:22px;border:1px solid var(--line);background:#17172beF;border-radius:22px;padding:22px;display:none}.panel.active{display:block}.panel-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:15px}.panel-head h2{font-size:21px;margin:0}.close{background:#292943;color:#ddd;border:1px solid #444461;border-radius:10px;padding:7px 11px}
+label{display:block;color:#d8d7ee;font-size:13px;margin:12px 0 7px}input{width:100%;background:#0e0e20;border:1px solid #3b3b5a;color:white;padding:13px 14px;border-radius:12px;outline:none}input:focus{border-color:var(--purple)}.btn{border:0;border-radius:12px;padding:12px 17px;font-weight:800;color:#111126;background:linear-gradient(100deg,#ff79b9,#a68aff,#67e1e9);margin-top:13px}.btn.secondary{background:#2b2a49;color:#f5f4ff;border:1px solid #454465}.btn-row{display:flex;gap:9px;flex-wrap:wrap}.result{margin-top:17px;padding:17px;border:1px dashed #66608c;border-radius:15px;background:#111126;display:none}.result.show{display:block}.result h3{margin:0 0 8px;color:#aef5fa}.result p{margin:0;line-height:1.6;white-space:pre-wrap}.result-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:13px}.small{font-size:12px;color:var(--muted);line-height:1.5}.quiz-options{display:grid;gap:9px;margin-top:12px}.choice{background:#22223e;border:1px solid #444465;color:white;border-radius:12px;padding:12px;text-align:left}.choice:hover{border-color:var(--pink)}
+footer{text-align:center;color:#8887a8;font-size:12px;padding:34px 10px 18px}a{color:#a9a0ff}
+@media(max-width:600px){.wrap{padding:16px}.hero{padding:30px 4px 22px}.hero h1{letter-spacing:-1.2px}.panel{padding:17px}.tag{font-size:10px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><div class="brand"><div class="logo">K</div><span>KRAZVION <span class="gradient">AI FUN</span></span></div><div class="tag">PLAY • CREATE • SHARE</div></header>
+<section class="hero"><div class="eyebrow">YOUR DAILY DOSE OF FUN</div><h1>Make something <span class="gradient">fun today.</span></h1><p>मजेदार नाम बनाओ, अपनी पर्सनैलिटी जानो, कैप्शन सोचो और दोस्तों को चैलेंज भेजो — सब एक ही जगह!</p></section>
+<div class="section-title"><h2>✨ Explore fun tools</h2><span>एक टूल चुनकर शुरू करो</span></div>
+<div class="grid">
+<button class="tool" data-tool="nick"><div class="emoji">😎</div><h3>Nickname Generator</h3><p>अपने नाम से मजेदार और स्टाइलिश निकनेम बनाओ।</p></button>
+<button class="tool" data-tool="quiz"><div class="emoji">🧠</div><h3>Personality Quiz</h3><p>छोटे-से क्विज से अपना fun personality type जानो।</p></button>
+<button class="tool" data-tool="caption"><div class="emoji">😂</div><h3>Funny Caption</h3><p>अपनी पोस्ट या रील के लिए मजेदार कैप्शन पाओ।</p></button>
+<button class="tool" data-tool="gaming"><div class="emoji">🎮</div><h3>Gaming Name</h3><p>गेमिंग के लिए दमदार नाम और स्टाइलिश टेक्स्ट।</p></button>
+<button class="tool" data-tool="challenge"><div class="emoji">⚡</div><h3>Challenge Zone</h3><p>दोस्तों के साथ खेलने के लिए हल्के-फुल्के चैलेंज।</p></button>
+</div>
+
+<section class="panel" id="panel">
+<div class="panel-head"><h2 id="panelTitle">Tool</h2><button class="close" id="close">बंद करें ✕</button></div>
+<div id="toolBody"></div>
+<div class="result" id="result"><h3 id="resultTitle">तुम्हारा रिजल्ट</h3><p id="resultText"></p><div class="result-actions"><button class="btn" id="share">शेयर करो ↗</button><button class="btn secondary" id="copy">कॉपी करो</button><button class="btn secondary" id="again">फिर से बनाओ</button></div></div>
+</section>
+<footer>© 2026 Krazvion AI Fun · Made for fun, creativity and sharing.<br>यह शुरुआती डेमो है — अभी रिजल्ट ब्राउज़र में ही बनते हैं, किसी paid AI API की जरूरत नहीं।</footer>
+</div>
+<script>
+const panel=document.getElementById('panel'), body=document.getElementById('toolBody'), title=document.getElementById('panelTitle'), result=document.getElementById('result'), resultText=document.getElementById('resultText'), resultTitle=document.getElementById('resultTitle');
+let currentTool='', lastResult='';
+const nickBits=['बादशाह','रॉकेट','टाइगर','सुल्तान','मास्टर','चैंपियन','नवाब','स्टार','बॉस','धुरंधर'];
+const gameBits=['亗','乂','么','ツ','メ','★','⚡','〆'];
+const captions=['चेहरा innocent, दिमाग में 1000 tabs खुले हैं 😂','आज mood ऐसा है जैसे Monday ने छुट्टी कैंसिल कर दी हो!','मैं late नहीं हूँ, बस entry cinematic होती है 😎','काम छोटा हो या बड़ा, पहले पानी और फिर drama!','मेरी लाइफ का loading screen अभी तक खत्म नहीं हुआ 🤣','Confidence full, battery low. 🔋'];
+const challenges=['30 सेकंड तक बिना हँसे रहो 😐','अपने दोस्त को सबसे अजीब लेकिन प्यारा nickname दो','किसी चीज़ का विज्ञापन ऐसे करो जैसे वह दुनिया की सबसे बड़ी invention हो','10 सेकंड में अपने पसंदीदा गाने का नाम बताओ','आज किसी दोस्त को एक genuine compliment दो'];
+function showResult(t,txt){resultTitle.textContent=t;resultText.textContent=txt;lastResult=t+'\\n'+txt;result.classList.add('show')}
+function openTool(name){currentTool=name;panel.classList.add('active');result.classList.remove('show');let html='';
+const configs={
+nick:['😎 Nickname Generator','nick'],
+quiz:['🧠 Personality Quiz','quiz'],
+caption:['😂 Funny Caption Generator','caption'],
+gaming:['🎮 Gaming Name Generator','gaming'],
+challenge:['⚡ Challenge Zone','challenge']};
+title.textContent=configs[name][0];
+if(name==='nick')html='<label>अपना नाम लिखो</label><input id="nameInput" maxlength="24" placeholder="जैसे: Keshav"><button class="btn" id="make">निकनेम बनाओ ✨</button>';
+if(name==='quiz')html='<p class="small">जल्दी से एक विकल्प चुनो — कोई सही या गलत जवाब नहीं है।</p><div id="quizArea"></div>';
+if(name==='caption')html='<label>किस तरह का कैप्शन चाहिए?</label><input id="topicInput" maxlength="50" placeholder="जैसे: दोस्तों के साथ फोटो, स्कूल, गेमिंग"><button class="btn" id="make">कैप्शन बनाओ 😂</button>';
+if(name==='gaming')html='<label>अपना नाम या पसंदीदा शब्द लिखो</label><input id="nameInput" maxlength="20" placeholder="जैसे: Keshav"><button class="btn" id="make">Gaming Name बनाओ 🎮</button>';
+if(name==='challenge')html='<p class="small">दोस्तों के साथ मजे के लिए एक हल्का-फुल्का चैलेंज पाओ।</p><button class="btn" id="make">मेरा चैलेंज बताओ ⚡</button>';
+body.innerHTML=html;
+if(name==='quiz')renderQuiz();
+const make=document.getElementById('make');if(make)make.addEventListener('click',()=>generate(name));
+panel.scrollIntoView({behavior:'smooth',block:'start'});
+}
+function generate(name){
+if(name==='nick'){let n=document.getElementById('nameInput').value.trim();if(!n)return alert('पहले अपना नाम लिखो।');let b=nickBits[Math.floor(Math.random()*nickBits.length)];showResult('तुम्हारा Nickname',`${n} ${b}\\n${n} The Legend\\n亗 ${n} 亗`)}
+if(name==='caption'){let topic=document.getElementById('topicInput').value.trim();let c=captions[Math.floor(Math.random()*captions.length)];showResult('तुम्हारा Funny Caption',`${c}\\n${topic?'Topic: '+topic:'अपनी पोस्ट के लिए इस्तेमाल करो!'}\\n#KrazvionAIFun #FunnyMoments`)}
+if(name==='gaming'){let n=document.getElementById('nameInput').value.trim();if(!n)return alert('पहले नाम या शब्द लिखो।');let s=gameBits[Math.floor(Math.random()*gameBits.length)];showResult('तुम्हारा Gaming Name',`${s}${n}${s}\\n亗 ${n.toUpperCase()} 亗\\n${n}_OPツ\\n『${n}』`)}
+if(name==='challenge'){showResult('आज का Challenge',challenges[Math.floor(Math.random()*challenges.length)])}
+}
+function renderQuiz(){const qs=[{q:'फ्री टाइम में क्या करना पसंद है?',a:['दोस्तों के साथ मस्ती','गेम खेलना','कुछ नया सीखना']},{q:'ग्रुप में तुम कैसे हो?',a:['सबको हँसाता/हँसाती हूँ','शांत observer','नए ideas देता/देती हूँ']},{q:'तुम्हारा perfect दिन?',a:['Adventure और मस्ती','आराम और गेमिंग','कुछ create करना']}];let i=0,score=0;const area=document.getElementById('quizArea');function draw(){if(i>=qs.length){let types=score===0?'The Entertainer 😂':score===1?'The Game Changer 🎮':'The Creative Mind 💡';showResult('तुम्हारी Fun Personality',types+'\\nतुम्हारी अपनी अलग पहचान है — इसे enjoy करो!');area.innerHTML='<button class="btn secondary" id="restartQuiz">क्विज दोबारा खेलो</button>';document.getElementById('restartQuiz').onclick=()=>{i=0;score=0;result.classList.remove('show');draw()};return}area.innerHTML='<h3>'+qs[i].q+'</h3><div class="quiz-options">'+qs[i].a.map((a,j)=>'<button class="choice" data-score="'+j+'">'+a+'</button>').join('')+'</div>';area.querySelectorAll('button').forEach(b=>b.onclick=()=>{score+=Number(b.dataset.score);i++;draw()})}draw()}
+document.querySelectorAll('.tool').forEach(b=>b.addEventListener('click',()=>openTool(b.dataset.tool)));
+document.getElementById('close').onclick=()=>panel.classList.remove('active');
+document.getElementById('again').onclick=()=>{result.classList.remove('show');generate(currentTool)};
+document.getElementById('copy').onclick=async()=>{try{await navigator.clipboard.writeText(lastResult);document.getElementById('copy').textContent='कॉपी हो गया ✓'}catch(e){alert('कॉपी नहीं हो पाया — रिजल्ट को select करके कॉपी करें।')}};
+document.getElementById('share').onclick=async()=>{try{if(navigator.share)await navigator.share({title:'Krazvion AI Fun',text:lastResult+'\\nTry Krazvion AI Fun!'});else{await navigator.clipboard.writeText(lastResult+'\\nTry Krazvion AI Fun!');alert('रिजल्ट कॉपी हो गया। अब दोस्तों को भेज दो!')}}catch(e){}};
+</script>
+</body></html>
